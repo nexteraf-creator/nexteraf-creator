@@ -9,7 +9,6 @@ I'm Nexteraf — a software developer and open-source enthusiast. I build web an
 - 📫 How to reach me: see my GitHub profile
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=akash098p&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&count_private=true" height="170" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=akash098p&layout=compact&langs_count=10&theme=tokyonight&hide_border=true" height="170" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=nexteraf-creator&show_icons=true&theme=tokyonight&count_private=true" height="170" />
 
 </p>
